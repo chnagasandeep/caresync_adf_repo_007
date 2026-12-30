@@ -44,6 +44,10 @@
 				],
 				"userProperties": [],
 				"typeProperties": {
+					"items": {
+						"value": "@activity('Read Source Tables List').output.value.table_id",
+						"type": "Expression"
+					},
 					"activities": [
 						{
 							"name": "Test Variable",
