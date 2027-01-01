@@ -184,7 +184,7 @@
 					"notebookPath": "/caresync-repo/caresync_adb_repo_007/Bronze_to_Silver",
 					"baseParameters": {
 						"table_name": {
-							"value": "@activity('Read Table Details').output.firstRow.bronze_table_name",
+							"value": "@activity('Read Table Details').output.firstRow.silver_table_name",
 							"type": "Expression"
 						},
 						"landing_timestamp": {
