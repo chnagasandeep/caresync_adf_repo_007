@@ -184,6 +184,14 @@
 						"landing_timestamp": {
 							"value": "@variables('start_date')",
 							"type": "Expression"
+						},
+						"load_type": {
+							"value": "@activity('Read Table Details').output.firstRow.load_type",
+							"type": "Expression"
+						},
+						"merge_key": {
+							"value": "@coalesce(\n    activity('Read Table Details').output.firstRow.merge_keys,'')\n    )",
+							"type": "Expression"
 						}
 					}
 				},
