@@ -318,6 +318,8 @@
 			{
 				"name": "Checking load type and update watermark",
 				"type": "IfCondition",
+				"state": "Inactive",
+				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "Bronze to Silver",
