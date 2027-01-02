@@ -51,35 +51,6 @@
 					"isSequential": false,
 					"activities": [
 						{
-							"name": "Ingest from Source to Silver",
-							"type": "ExecutePipeline",
-							"dependsOn": [
-								{
-									"activity": "Insert In Progress Status",
-									"dependencyConditions": [
-										"Succeeded"
-									]
-								}
-							],
-							"policy": {
-								"secureInput": false
-							},
-							"userProperties": [],
-							"typeProperties": {
-								"pipeline": {
-									"referenceName": "PL_SOURCE_TO_SILVER_INNER",
-									"type": "PipelineReference"
-								},
-								"waitOnCompletion": true,
-								"parameters": {
-									"table_id": {
-										"value": "@item().table_id",
-										"type": "Expression"
-									}
-								}
-							}
-						},
-						{
 							"name": "Insert In Progress Status",
 							"type": "Script",
 							"dependsOn": [],
@@ -113,9 +84,9 @@
 							"type": "Script",
 							"dependsOn": [
 								{
-									"activity": "Ingest from Source to Silver",
+									"activity": "Insert In Progress Status",
 									"dependencyConditions": [
-										"Failed"
+										"Succeeded"
 									]
 								}
 							],
